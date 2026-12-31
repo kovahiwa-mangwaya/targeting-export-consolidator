@@ -1,0 +1,12 @@
+# Household exports and generated workbooks
+RAW_DATA/
+CONSOLIDATED/
+*.xlsx
+
+# Local Python environment and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
